@@ -11,3 +11,31 @@ Con estos programas, tendremos los programas base que harán falta para instalar
 * curl https://omnitruck.chef.io/install.sh | bash -s -- -P inspec
 
 Con esto, tendremos el inspec instalado en nuestro dispositivo.
+
+Tras eso, tenemos que instalar SSH en todas las maquinas para comprobar los scripts de control que vamos a hacer a cada una de las maquinas.
+
+Y ahora, lo que debemos hacer es scripts, de los programas que queremos que tenga instalado:
+
+* SSH:
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/91952085/ca6a3a41-cfe9-4ebc-b93c-8144f2909902)
+
+* FTP:
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/91952085/e1e97055-b052-4cd8-9ac9-f91862c1405f)
+
+* HTTP:
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/91952085/9f09409b-8376-42c5-a527-6f377beab3b7)
+
+* MySQL:
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/91952085/34cf2ee3-c677-40b3-9d02-092546a82d39)
+
+Tras, tener todos los scripts en nuestro ordenador principal, entonces vamos a comprobar que tenemos los servicios en cada uno con los siguientes comandos, y antes de empezar tenemos que crear en todos los ordenadores menos el principal un usuario, para entrar a la maquina con ssh:
+
+
+*  adduser user
+*  inspec exec /root/my_nginx/controls/ssh.rb -t ssh://user:user@192.168.1.222
+
+Cambiando la ip, dependiendo del ordenador que se haga.

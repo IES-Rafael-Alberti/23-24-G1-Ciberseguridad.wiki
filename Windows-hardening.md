@@ -119,7 +119,7 @@ En este apartados vamos a deshabilitar los protocolos que no son necesarios para
 ![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/5cf83842-8b8b-4d33-859b-980b12bb955d)
 
 Como para nuestro ordenador no necesitamos este servicio, vamos a desactivarlo, para ello colocamos el siguiente comando para desactivar el SMB1 y SMB2 respectivamente.
-> Set-SmbServerConfiguration -EnableSMB1Protocol $false
+> Set-SmbServerConfiguration -EnableSMB1Protocol $false  
 > Set-SmbServerConfiguration -EnableSMB2Protocol $false
 
 

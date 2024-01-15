@@ -16,21 +16,21 @@ Ahora vamos a empezar a desinstalar los programas prescindibles, para ello, simp
 
 Este paso lo vamos a repetir con todos los programas que no vamos a necesitar, a continuación, le dejaremos un lista de los programas desinstalados:
 
-•	Centro de opiniones de Windows
-•	El tiempo
-•	Grabadora de voz
-•	Groove Música
-•	Microsoft Solitaire Colection
-•	OneNote
-•	Paint 3D
-•	Peliculas y TV
-•	Portal de realidad mixta
-•	Recomendaciones
-•	Skype
-•	Sticky Notes
-•	Visor 3D
-•	Xbox
-•	Xbox Live
+* Centro de opiniones de Windows
+* El tiempo
+* Grabadora de voz
+* Groove Música
+* Microsoft Solitaire Colection
+* OneNote
+* Paint 3D
+* Peliculas y TV
+* Portal de realidad mixta
+* Recomendaciones
+* Skype
+* Sticky Notes
+* Visor 3D
+* Xbox
+* Xbox Live
 
 
 

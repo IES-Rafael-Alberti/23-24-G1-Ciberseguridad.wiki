@@ -80,3 +80,50 @@ Esto lo realizaremos con cada servicio que queremos cambiar el tipo de inicio, a
 * Servicio de sincronización de hora de Hyper-V -> Deshabilitado
 * Servicio de virtualización de Escritorio remoto de Hyper-V -> Deshabilitado
 
+## Protocolos
+
+En este apartados vamos a deshabilitar los protocolos que no son necesarios para el objetivo de uso de este equipo.
+
+* OpenSSH Server: Este servicio lo desactivaremos igual que los servicios del apartado anterior.
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/cf514e7e-82fb-4088-95fa-aeb40c973dca)
+
+* FTP: Para este servicios deberemos acceder a las características de Windows, para ello, hacemos clic en el menú inicio y escribimos "Agregar o desactivar características de Windows", acto seguido buscamos el servicio y desmarcamos la casilla.
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/e978d787-e671-4c64-970e-c8e9ee793877)
+
+* IPv6: Este protocolo deberemos desactivarlos desde la configuración de red del equipo, nos dirigimos a Panel de control -> Redes e Internet -> Centro de redes y recursos compartidos, clicamos en las propiedades de nuestro adaptador de red y desmarcamos la casilla de "Protocolo de Internet versión 6".
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/11c409c8-5886-440e-99b2-c0da033e35d6)
+
+* ICMP: Para deshabilitar este servicios nos dirigimos a la configuración avanzada de nuestro Firewall de Windows y buscamos las casillas sobre ICMP.
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/716afd5b-dd4d-4f6b-a2d9-ff333f85d5af)
+
+* RPD: Desde el panel de control – Sistema y Seguridad – Escritorio remoto, deshabilitamos esta opción.
+ 
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/9f7ea972-8580-4343-8b03-64a9ddc15a12)
+ 
+* NFS: Este lo desactivaremos al igual que el protocolo FTP, desde caracteristicas de Windows.
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/32774777-0c94-43be-956c-15807a3fb56b)
+
+
+* Telnet: Igual que el punto anterior.
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/cdae3680-fb55-4dc5-9346-65166ee1729b)
+
+* SMB: Vamos a comprobar el estado actual del protocolo SMB, para ello en la powershell de Windows ingresamos el siguiente comando:
+> Get-SmbServerConfiguration | Select EnableSMB2Protocol
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/5cf83842-8b8b-4d33-859b-980b12bb955d)
+
+Como para nuestro ordenador no necesitamos este servicio, vamos a desactivarlo, para ello colocamos el siguiente comando para desactivar el SMB1 y SMB2 respectivamente.
+> Set-SmbServerConfiguration -EnableSMB1Protocol $false
+> Set-SmbServerConfiguration -EnableSMB2Protocol $false
+
+
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/4f8c19fb-fd72-4409-a9c0-5dcd7ae59bb3)
+![image](https://github.com/IES-Rafael-Alberti/23-24-G1-Ciberseguridad/assets/146707444/b29526e9-d49f-4b40-aeda-b0ff80c9980d)
+
+

@@ -1,6 +1,10 @@
+# Linux
+
 El primer paso que hemos hecho fue instalar una maquina virtual con Linux Server de Base, desde 0. Tras eso, lo primero que tenemos que hacer para empezar a proteger nuestro Kernel es un:
 
 * sudo apt-get update
+
+# Servicios 
 
 Para saber si tenemos todos los paquetes instalados ya actualizados desde el principio.
 
@@ -24,6 +28,8 @@ En mi máquina virtual que esta recién actualizada solo esta ModemManager.servi
 Si queremos volver a listar los servicios que hemos deshabilitado sería con: 
 
 * systemctl list-unit-files --type service --all
+
+# Permisos de Ficheros
 
 Ahora vamos a cambiar permisos de ficheros y modificaciones de archivos, por ejemplo, ahora vamos a bloquear el acceso al resto de usuarios de la maquina a todos los ficheros que se creen en el futuro en las cuentas de usuario, que podría funcionar con estos dos comandos:
 

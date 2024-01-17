@@ -1,3 +1,3 @@
-* Adrián Campó Merlo -> Realizar la protección del Kernel en Windows y discusión de los posibles protecciones para Windows como para Ubuntu.
+* Adrián Campó Merlo -> Realizar la limpieza de programas, servicios y protocolos innecesarios en Windows y discusión de los posibles protecciones para Windows como para Ubuntu.
 * Rafael Valverde Cros -> Realizar la protección del Kernel en Ubuntu Server y discusión de los posibles protecciones para Windows como para Ubuntu.
 * Eduardo de Motrico Fedriani -> Búsqueda de Información de Kernel Hardening y discusión de los posibles protecciones para Windows como para Ubuntu.
